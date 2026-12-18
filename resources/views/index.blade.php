@@ -13,23 +13,28 @@
     .yu a { color: inherit; text-decoration: none; }
     .yu img { max-width: 100%; height: auto; display: block; }
     .yu h1, .yu h2, .yu h3, .yu h4, .yu h5 { font-weight: 700; line-height: 1.5; margin: 0; color: #000; }
+    .yu-head h2, .yu-head h3, .yu-call h2, .yu-feats h5, .yu-chefs h4 { font-weight: 600; }
     .yu-red { color: #d53e3e; }
     .yu-wrap { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
     .yu-header { background: #fff; position: sticky; top: 0; z-index: 6; }
-    .yu-bar { min-height: 106px; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 28px; }
-    .yu a.yu-word { color: #000; font-size: 30px; font-weight: 700; line-height: 1; white-space: nowrap; padding: 5px 0; }
+    .yu-bar { min-height: 106px; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 28px 10px 48px; }
+    .yu a.yu-word { color: #000; font-size: 20px; font-weight: 600; line-height: 1; white-space: nowrap; padding: 5px 0; }
     .yu a.yu-word span { color: #d53e3e; }
     .yu-nav { display: flex; align-items: center; gap: 0; list-style: none; margin: 0; padding: 0; }
     .yu-nav a { color: #000; font-size: 20px; font-weight: 700; padding: 8px 16px; display: block; }
-    .yu-nav a.is-on { font-weight: 700; }
+    .yu-nav a.is-on { font-weight: 700; text-decoration: underline; text-underline-offset: 6px; }
     .yu a.yu-book, .yu button.yu-book { display: inline-flex; align-items: center; justify-content: center; background: #d53e3e; color: #fff; border: 0; border-radius: 33px; font-family: inherit; font-size: 16px; font-weight: 400; letter-spacing: 1.1px; padding: 11px 34px; min-height: 50px; cursor: pointer; }
-    .yu-burger { display: none; width: 25px; height: 25px; padding: 0; border: 0; background: transparent; color: #d53e3e; align-items: center; justify-content: center; }
+    .yu-burger { display: none; width: 25px; height: 25px; padding: 0; border: 0; background: transparent; color: rgb(26, 26, 26); align-items: center; justify-content: center; }
     .yu-burger span, .yu-burger span:before, .yu-burger span:after { display: block; width: 22px; height: 2px; background: currentColor; position: relative; }
     .yu-burger span:before, .yu-burger span:after { content: ""; position: absolute; left: 0; }
     .yu-burger span:before { top: -7px; }
     .yu-burger span:after { top: 7px; }
-    .yu-hero { background: #eee; }
-    .yu-hero-grid { max-width: 1140px; margin: 0 auto; padding: 70px 28px 80px; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: 28px; align-items: center; }
+    .yu-hero { background: #eee; height: 800px; display: flex; align-items: center; }
+    .yu-hero-grid { max-width: 1140px; margin: 0 auto; padding: 0 28px; width: 100%; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: 28px; align-items: center; }
+    .yu-hero-actions { display: flex; align-items: center; gap: 20px; }
+    .yu a.yu-book-hero { width: 106px; height: 98px; padding: 8px 6px; flex-direction: column; line-height: 1.05; gap: 0; white-space: normal; }
+    .yu a.yu-hero-play { width: 60px; height: 60px; border-radius: 50%; background: #212529; position: relative; flex: none; }
+    .yu a.yu-hero-play:after { content: ""; position: absolute; left: 24px; top: 18px; border-style: solid; border-width: 12px 0 12px 18px; border-color: transparent transparent transparent #fff; }
     .yu-hero h1 { font-size: 64px; line-height: 1.5; }
     .yu-hero p { margin: 18px 0 28px; font-size: 20px; font-weight: 700; max-width: 620px; }
     .yu-hero img { width: 100%; max-width: 388px; margin-left: auto; }
@@ -41,9 +46,9 @@
     .yu-head h3 { font-size: 44px; }
     .yu-about { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.85fr); gap: 28px; align-items: end; }
     .yu-about-photo { min-height: 640px; background: #222 center/cover no-repeat; position: relative; }
-    .yu-call { position: absolute; left: 28px; bottom: 36px; color: #fff; text-shadow: 0 2px 12px rgba(0,0,0,.55); }
-    .yu-call h4 { color: #fff; font-size: 32px; }
-    .yu-call h2 { color: #fff; font-size: 52px; }
+    .yu-call { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(520px, 88%); background: #fff; color: #000; text-align: center; padding: 28px 20px; }
+    .yu-call h4 { color: #000; font-size: 32px; font-weight: 700; }
+    .yu-call h2 { color: #000; font-size: 52px; }
     .yu-about-copy p { margin: 0 0 14px; }
     .yu-about-copy ul { margin: 0 0 14px; padding: 0; list-style: none; }
     .yu-about-copy li { margin: 8px 0; padding-left: 22px; position: relative; }
@@ -56,81 +61,101 @@
     .yu-why-box { background: #d53e3e; color: #fff; padding: 36px 28px 40px; min-height: 520px; }
     .yu-why-box h3 { color: #fff; font-size: 44px; margin-bottom: 16px; }
     .yu-why-box p { margin: 0 0 16px; color: #fff; }
-    .yu a.yu-more { display: inline-flex; align-items: center; justify-content: center; margin-top: 12px; min-height: 50px; padding: 8px 28px; background: #dd5a5a; color: #fff; border-radius: 33px; font-size: 16px; }
+    .yu a.yu-more { display: inline-flex; align-items: center; justify-content: center; margin-top: 12px; width: 132px; height: 50px; padding: 0; background: #dd5a5a; color: #fff; border-radius: 33px; font-size: 16px; }
     .yu-feats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; padding-top: 48px; }
-    .yu-feats svg { width: 32px; height: 32px; fill: #d53e3e; margin-bottom: 10px; }
-    .yu-feats h5 { font-size: 24px; margin: 0 0 8px; }
-    .yu-feats p { margin: 0; font-size: 20px; }
-    .yu-counts { position: relative; background: #222 center/cover no-repeat; color: #fff; }
+    .yu-feats article { background: #fff; text-align: center; padding: 36px 16px 28px; display: flex; flex-direction: column; align-items: center; }
+    .yu-badge { width: 64px; height: 64px; border-radius: 50%; background: rgba(206, 18, 18, 0.1); color: #d53e3e; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 16px; }
+    .yu-badge svg { width: 32px; height: 32px; fill: currentColor; }
+    .yu-feats h5 { font-size: 24px; margin: 0 0 8px; text-align: center; }
+    .yu-feats p { margin: 0; font-size: 20px; text-align: center; }
+    .yu-counts { position: relative; background: #222 center/cover no-repeat; color: #fff; height: 350px; }
     .yu-counts:before { content: ""; position: absolute; inset: 0; background: rgba(0, 0, 0, 0.63); }
-    .yu-counts-row { position: relative; max-width: 1140px; margin: 0 auto; padding: 78px 20px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); text-align: center; gap: 12px; }
+    .yu-counts-row { position: relative; max-width: 1140px; height: 350px; margin: 0 auto; padding: 0 20px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); text-align: center; gap: 12px; align-items: center; }
     .yu-counts h2 { color: #fff; font-size: 52px; }
     .yu-counts p { margin: 0; color: #fff; font-size: 20px; font-weight: 700; }
-    .yu-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 0 auto 28px; padding: 12px 16px; width: fit-content; max-width: 100%; background: #fbecec; }
-    .yu-tab { border: 0; background: transparent; font-family: inherit; font-size: 20px; font-weight: 700; letter-spacing: 1.1px; cursor: pointer; color: #000; }
-    .yu-tab.is-on { color: #d53e3e; }
+    .yu-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 0 auto 28px; padding: 0; width: fit-content; max-width: 100%; background: transparent; }
+    .yu-tab { border: 0; background: transparent; font-family: inherit; font-size: 20px; font-weight: 700; letter-spacing: 1.1px; cursor: pointer; color: #000; padding: 8px 18px; }
+    .yu-tab.is-on { color: #d53e3e; text-decoration: underline; text-underline-offset: 4px; background: #fff; border: 1px solid #f0d6d6; border-radius: 50px; }
     .yu-dishes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
-    .yu-dish { background: #fbecec; min-width: 0; }
+    .yu-dish { background: #fbecec; min-width: 0; border-radius: 30px; overflow: hidden; }
     .yu-dish-photo { height: 300px; background: #fff center/contain no-repeat; position: relative; }
-    .yu-price { position: absolute; right: 8px; top: -18px; width: 110px; height: 110px; border-radius: 50%; background: #d53e3e; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 28px; font-weight: 700; }
+    .yu-price { position: absolute; right: 0; top: 0; min-width: 92px; height: 42px; padding: 0 14px; border-radius: 0 0 0 12px; background: #d53e3e; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 700; }
     .yu-dish-body { padding: 22px 18px 26px; }
     .yu-dish h3 { font-size: 28px; margin-bottom: 8px; }
     .yu-tags { display: flex; flex-wrap: wrap; gap: 10px; }
     .yu-cat { position: absolute; left: 16px; top: 16px; margin: 0; color: #d53e3e; font-weight: 700; }
-    .yu-quotes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
-    .yu-quote img { width: 120px; height: 120px; object-fit: cover; border-radius: 50%; margin-bottom: 12px; }
-    .yu-quote h4 { font-size: 24px; margin-bottom: 12px; }
-    .yu-quote h5 { font-size: 24px; }
+    .yu-slider { position: relative; }
+    .yu-viewport { overflow: hidden; }
+    .yu-track { display: flex; width: 100%; transition: transform .35s ease; }
+    .yu-slide { flex: 0 0 100%; min-width: 0; }
+    .yu-quote { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(180px, 0.6fr); gap: 28px; align-items: center; padding: 12px 48px; }
+    .yu-quote h4 { font-size: 32px; font-weight: 600; margin: 0; }
+    .yu-quote h5 { font-size: 28px; font-weight: 600; }
     .yu-quote p { margin: 0; }
+    .yu-dots { display: flex; justify-content: center; gap: 8px; margin-top: 18px; }
+    .yu-dot { width: 12px; height: 12px; border-radius: 50%; border: 0; background: #ccc; padding: 0; cursor: pointer; }
+    .yu-dot.is-on { background: #d53e3e; }
+    .yu-prev, .yu-next { position: absolute; top: 38%; width: 42px; height: 42px; border-radius: 50%; border: 0; background: #fff; color: #000; font-size: 22px; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,.12); }
+    .yu-prev { left: 0; }
+    .yu-next { right: 0; }
+    .yu-gal-slide { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .yu-gal-slide img { width: 100%; aspect-ratio: 1; object-fit: cover; }
     .yu-parties { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .yu-party { min-height: 560px; background: #222 center/cover no-repeat; color: #fff; position: relative; display: flex; align-items: flex-end; }
     .yu-party:before { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent, rgba(0,0,0,.75)); }
     .yu-party div { position: relative; padding: 32px 28px; }
     .yu-party h3, .yu-party h2, .yu-party p { color: #fff; }
     .yu-party h3 { font-size: 44px; }
-    .yu-party h2 { font-size: 52px; }
+    .yu-party h2 { font-size: 52px; display: inline-block; border-bottom: 2px solid #d53e3e; line-height: 1; padding-bottom: 4px; }
     .yu-chefs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
-    .yu-chefs img { width: 100%; aspect-ratio: 1; object-fit: cover; }
-    .yu-chefs h4 { font-size: 32px; margin-top: 12px; }
+    .yu-chefs article { background: #e6e6e6; padding: 28px 18px; }
+    .yu-chefs h4 { font-size: 32px; margin-top: 0; }
     .yu-chefs p { margin: 4px 0; }
     .yu-book { display: grid; grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr); min-height: 500px; }
     .yu-book-photo { background: #222 center/cover no-repeat; min-height: 320px; }
     .yu-book-form { background: rgba(55, 55, 63, 0.04); padding: 36px 28px; }
     .yu-form { display: grid; gap: 12px; }
     .yu-form input, .yu-form textarea { width: 100%; border: 1px solid #ddd; background: #fff; padding: 14px 16px; font-family: inherit; font-size: 20px; letter-spacing: 1.1px; }
-    .yu-gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
-    .yu-gallery img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+    .yu-footer h4 { color: #fff; font-size: 32px; margin-bottom: 8px; display: flex; align-items: center; gap: 8px; }
+    .yu-footer h4 svg { width: 22px; height: 22px; fill: #fff; flex: none; }
     .yu-contact { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 28px; }
     .yu-info { background: #f4f4f4; padding: 22px 24px; }
     .yu-info h4 { font-size: 32px; }
     .yu-info p { margin: 6px 0 0; }
     .yu-footer { background: #1f1f24; color: #fff; padding: 56px 20px 24px; }
-    .yu-footer h4 { color: #fff; font-size: 32px; margin-bottom: 8px; }
     .yu-footer p { margin: 0 0 6px; color: #fff; }
     .yu-footer-row { max-width: 1140px; margin: 0 auto; display: grid; grid-template-columns: 1.1fr 1.2fr 1fr 0.8fr; gap: 22px; }
     .yu-social { display: flex; gap: 10px; margin-top: 8px; }
-    .yu-social a { width: 32px; height: 32px; border: 1px solid #fff; border-radius: 50%; color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 16px; }
+    .yu-social a { width: 32px; height: 32px; border: 1px solid #fff; border-radius: 50%; color: #fff; display: inline-flex; align-items: center; justify-content: center; }
+    .yu-social svg { width: 16px; height: 16px; fill: #fff; }
     .yu-credit { max-width: 1140px; margin: 28px auto 0; color: #fff; font-size: 18px; }
     @media (max-width: 1024px) {
+        .yu-hero { height: auto; min-height: 0; padding: 36px 0 48px; }
         .yu-bar { flex-direction: column; justify-content: center; min-height: 0; padding: 16px 16px 12px; }
         .yu-nav { display: none; }
         .yu a.yu-book-nav { display: none; }
         .yu-burger { display: inline-flex; }
         .yu-header.is-open .yu-nav { display: flex; flex-direction: column; align-items: center; width: 100%; padding-bottom: 8px; }
         .yu-hero-grid, .yu-about, .yu-why-grid, .yu-book, .yu-contact, .yu-footer-row { grid-template-columns: 1fr; }
-        .yu-feats, .yu-counts-row, .yu-dishes, .yu-quotes, .yu-parties, .yu-chefs, .yu-gallery { grid-template-columns: 1fr 1fr; }
+        .yu-feats, .yu-dishes, .yu-parties, .yu-chefs { grid-template-columns: 1fr 1fr; }
         .yu-hero img { margin: 18px auto 0; }
         .yu-about-photo { min-height: 420px; }
         .yu-call h2 { font-size: 36px; }
+        .yu-quote, .yu-gal-slide { grid-template-columns: 1fr; }
+        .yu-gal-slide img + img { display: none; }
     }
     @media (max-width: 575px) {
         .yu-hero h1 { font-size: 32px; }
-        .yu-head h2, .yu-call h2, .yu-counts h2, .yu-party h2 { font-size: 32px; }
-        .yu-head h3, .yu-why-box h3, .yu-party h3 { font-size: 32px; }
-        .yu-feats, .yu-counts-row, .yu-dishes, .yu-quotes, .yu-parties, .yu-chefs, .yu-gallery, .yu-footer-row { grid-template-columns: 1fr; }
+        .yu-head h2, .yu-head h3 { font-size: 24.71px; font-weight: 600; }
+        .yu-call h2, .yu-counts h2, .yu-party h2 { font-size: 32px; }
+        .yu-why-box h3, .yu-party h3 { font-size: 32px; }
+        .yu-feats, .yu-dishes, .yu-parties, .yu-chefs, .yu-footer-row { grid-template-columns: 1fr; }
         .yu-why-box { min-height: 0; }
         .yu-dish-photo { height: 220px; }
         .yu-party { min-height: 420px; }
+        .yu a.yu-book-hero { display: block; width: 139px; height: 50px; line-height: 50px; text-align: center; white-space: nowrap; padding: 0; }
+        .yu a.yu-book-hero span { display: inline; }
+        .yu a.yu-book-hero span + span:before { content: "\00a0"; }
     }
 </style>
 @endsection
@@ -167,7 +192,10 @@
             <div>
                 <h1>Enjoy Your Healthy<br>Delicious Food</h1>
                 <p>Sed autem laudantium dolores. Voluptatem itaque ea consequatur eveniet. Eum quas beatae cumque eum quaerat.</p>
-                <a class="yu-book" href="#book">Book a Table</a>
+                <div class="yu-hero-actions">
+                    <a class="yu-book yu-book-hero" href="#book"><span>Book</span><span>a</span><span>Table</span></a>
+                    <a class="yu-hero-play" href="https://www.youtube.com/watch?v=LXb3EKWsInQ" aria-label="Play"></a>
+                </div>
             </div>
             <img src="{{ $pic('hero-img.png') }}" alt="Black bowl of tofu and peppers">
         </div>
@@ -214,17 +242,17 @@
             </div>
             <div class="yu-feats">
                 <article>
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l5 5v15H6V2zm8 1.5V8h4.5L14 3.5zM8 12h8v1.5H8V12zm0 3h8v1.5H8V15zm0 3h5v1.5H8V18z"/></svg>
+                    <span class="yu-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l5 5v15H6V2zm8 1.5V8h4.5L14 3.5zM8 12h8v1.5H8V12zm0 3h8v1.5H8V15zm0 3h5v1.5H8V18z"/></svg></span>
                     <h5>Corporis voluptates officia eiusmod</h5>
                     <p>Consequuntur sunt aut quasi enim aliquam quae harum pariatur laboris nisi ut aliquip</p>
                 </article>
                 <article>
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l4 7 7 .8-5.2 4.7L19.5 22 12 18.2 4.5 22l1.7-7.5L1 7.8 8 7l4-5z"/></svg>
+                    <span class="yu-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l4 7 7 .8-5.2 4.7L19.5 22 12 18.2 4.5 22l1.7-7.5L1 7.8 8 7l4-5z"/></svg></span>
                     <h5>Ullamco laboris ladore pan</h5>
                     <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt</p>
                 </article>
                 <article>
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v4c0 5-3.8 8.4-9 10-5.2-1.6-9-5-9-10V7zm2 1.2V11c0 3.8 2.8 6.6 7 8 4.2-1.4 7-4.2 7-8V8.2l-7-3.1-7 3.1z"/></svg>
+                    <span class="yu-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v4c0 5-3.8 8.4-9 10-5.2-1.6-9-5-9-10V7zm2 1.2V11c0 3.8 2.8 6.6 7 8 4.2-1.4 7-4.2 7-8V8.2l-7-3.1-7 3.1z"/></svg></span>
                     <h5>Labore consequatur incidid dolore</h5>
                     <p>Aut suscipit aut cum nemo deleniti aut omnis. Doloribus ut maiores omnis facere</p>
                 </article>
@@ -307,39 +335,53 @@
                 <p>TESTIMONIALS</p>
                 <h2>What Are They Saying <span class="yu-red">About Us</span></h2>
             </div>
-            <div class="yu-quotes">
-                <article class="yu-quote">
-                    <img src="{{ $pic('tn-4-3404662741.jpg') }}" alt="Wilma Hover">
-                    <h4>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</h4>
-                    <h5>Wilma Hover</h5>
-                    <p>Example Inc.</p>
-                    <p>www.example.com</p>
-                    <p>Creator</p>
-                </article>
-                <article class="yu-quote">
-                    <img src="{{ $pic('tn-1-93840135.jpg') }}" alt="Hattie Nelson">
-                    <h4>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</h4>
-                    <h5>Hattie Nelson</h5>
-                    <p>Example Inc.</p>
-                    <p>www.example.com</p>
-                    <p>Game Designer</p>
-                </article>
-                <article class="yu-quote">
-                    <img src="{{ $pic('tn-2-1086308169.jpg') }}" alt="John Doe">
-                    <h4>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</h4>
-                    <h5>John Doe</h5>
-                    <p>Example Inc.</p>
-                    <p>www.example.com</p>
-                    <p>Social Media Ninja</p>
-                </article>
-                <article class="yu-quote">
-                    <img src="{{ $pic('tn-3-3397945676.jpg') }}" alt="Mark Brown">
-                    <h4>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</h4>
-                    <h5>Mark Brown</h5>
-                    <p>Example Inc.</p>
-                    <p>www.example.com</p>
-                    <p>Social Media Ninja</p>
-                </article>
+            <div class="yu-slider" data-yu-slider>
+                <div class="yu-viewport">
+                    <div class="yu-track">
+                        <article class="yu-slide yu-quote">
+                            <h4>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</h4>
+                            <div>
+                                <h5>Wilma Hover</h5>
+                                <p>Example Inc.</p>
+                                <p>www.example.com</p>
+                                <p>Creator</p>
+                            </div>
+                        </article>
+                        <article class="yu-slide yu-quote">
+                            <h4>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</h4>
+                            <div>
+                                <h5>Hattie Nelson</h5>
+                                <p>Example Inc.</p>
+                                <p>www.example.com</p>
+                                <p>Game Designer</p>
+                            </div>
+                        </article>
+                        <article class="yu-slide yu-quote">
+                            <h4>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</h4>
+                            <div>
+                                <h5>John Doe</h5>
+                                <p>Example Inc.</p>
+                                <p>www.example.com</p>
+                                <p>Social Media Ninja</p>
+                            </div>
+                        </article>
+                        <article class="yu-slide yu-quote">
+                            <h4>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</h4>
+                            <div>
+                                <h5>Mark Brown</h5>
+                                <p>Example Inc.</p>
+                                <p>www.example.com</p>
+                                <p>Social Media Ninja</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <div class="yu-dots">
+                    <button class="yu-dot is-on" type="button" aria-label="Testimonial 1"></button>
+                    <button class="yu-dot" type="button" aria-label="Testimonial 2"></button>
+                    <button class="yu-dot" type="button" aria-label="Testimonial 3"></button>
+                    <button class="yu-dot" type="button" aria-label="Testimonial 4"></button>
+                </div>
             </div>
         </div>
     </section>
@@ -384,19 +426,16 @@
             </div>
             <div class="yu-chefs">
                 <article>
-                    <img src="{{ $pic('tn-chefs-1-3499343984.jpg') }}" alt="Beverly A Richardson">
                     <h4>Beverly A Richardson</h4>
                     <p>Master Chef</p>
                     <p>Pop culture specialist. Evil tv practitioner. Friend of animals everywhere. Creator.</p>
                 </article>
                 <article>
-                    <img src="{{ $pic('tn-chefs-2-1979979270.jpg') }}" alt="Margaret J Otero">
                     <h4>Margaret J Otero</h4>
                     <p>Patissier</p>
                     <p>Gamer. Incurable twitter buff. Communicator. Zombie nerd. Devoted student.</p>
                 </article>
                 <article>
-                    <img src="{{ $pic('tn-chefs-3-1764649936.jpg') }}" alt="Maryln E Walker">
                     <h4>Maryln E Walker</h4>
                     <p>Cook</p>
                     <p>Gamer. Music maven. Hardcore social media ninja. Reader. Beer buff.</p>
@@ -433,15 +472,21 @@
                 <p>GALLERY</p>
                 <h2>Check <span class="yu-red">Our Gallery</span></h2>
             </div>
-            <div class="yu-gallery">
-                <img src="{{ $pic('gallery-1.jpg') }}" alt="Gallery photo 1">
-                <img src="{{ $pic('gallery-2.jpg') }}" alt="Gallery photo 2">
-                <img src="{{ $pic('gallery-3.jpg') }}" alt="Gallery photo 3">
-                <img src="{{ $pic('gallery-4.jpg') }}" alt="Gallery photo 4">
-                <img src="{{ $pic('gallery-5.jpg') }}" alt="Gallery photo 5">
-                <img src="{{ $pic('gallery-6.jpg') }}" alt="Gallery photo 6">
-                <img src="{{ $pic('gallery-7.jpg') }}" alt="Gallery photo 7">
-                <img src="{{ $pic('gallery-8.jpg') }}" alt="Gallery photo 8">
+            <div class="yu-slider" data-yu-photos>
+                <button class="yu-prev" type="button" aria-label="Previous">&#8249;</button>
+                <div class="yu-viewport">
+                    <div class="yu-gal-slide">
+                        <img src="{{ $pic('gallery-1.jpg') }}" alt="Gallery photo 1">
+                        <img src="{{ $pic('gallery-2.jpg') }}" alt="Gallery photo 2">
+                        <img src="{{ $pic('gallery-3.jpg') }}" alt="Gallery photo 3">
+                    </div>
+                </div>
+                <button class="yu-next" type="button" aria-label="Next">&#8250;</button>
+                <div class="yu-dots">
+                    <button class="yu-dot is-on" type="button" aria-label="Gallery 1"></button>
+                    <button class="yu-dot" type="button" aria-label="Gallery 2"></button>
+                    <button class="yu-dot" type="button" aria-label="Gallery 3"></button>
+                </div>
             </div>
         </div>
     </section>
@@ -483,26 +528,26 @@
     <footer class="yu-footer">
         <div class="yu-footer-row">
             <div>
-                <h4>Address</h4>
+                <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>Address</h4>
                 <p>A108 Adam Street</p>
                 <p>New York, NY 535022 - US</p>
             </div>
             <div>
-                <h4>Reservations</h4>
+                <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 7a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z"/></svg>Reservations</h4>
                 <p>Phone: +1 5589 55488 55</p>
                 <p>Email: info@example.com</p>
             </div>
             <div>
-                <h4>Opening Hours</h4>
+                <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 .01 20.01A10 10 0 0 0 12 2zm1 11V6h-2v7h6v-2h-4z"/></svg>Opening Hours</h4>
                 <p>Mon-Sat: 11AM - 23PM</p>
                 <p>Sunday: Closed</p>
             </div>
             <div>
                 <h4>Follow Us</h4>
                 <div class="yu-social">
-                    <a href="#contact" aria-label="Facebook">f</a>
-                    <a href="#contact" aria-label="Instagram">Ig</a>
-                    <a href="#contact" aria-label="Twitter">t</a>
+                    <a href="#contact" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h2.6l.4-3H13v-2c0-.6.4-1 1-1z"/></svg></a>
+                    <a href="#contact" aria-label="Twitter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 5.8a8.2 8.2 0 0 1-2.4.7 4.1 4.1 0 0 0 1.8-2.3 8.2 8.2 0 0 1-2.6 1 4.1 4.1 0 0 0-7 3.7A11.6 11.6 0 0 1 3 4.9a4.1 4.1 0 0 0 1.3 5.5 4 4 0 0 1-1.9-.5v.1a4.1 4.1 0 0 0 3.3 4 4.1 4.1 0 0 1-1.9.1 4.1 4.1 0 0 0 3.8 2.8A8.2 8.2 0 0 1 2 18.4 11.6 11.6 0 0 0 8.3 20.2c7.5 0 11.6-6.2 11.6-11.6v-.5A8.3 8.3 0 0 0 22 5.8z"/></svg></a>
+                    <a href="#contact" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 9H4V20h2.5V9zM5.2 4a1.6 1.6 0 1 0 0 3.2A1.6 1.6 0 0 0 5.2 4zM20 20h-2.5v-5.6c0-1.8-.8-2.4-1.8-2.4s-2 .9-2 2.5V20H11V9h2.4v1.5c.5-.9 1.7-1.8 3.4-1.8 2.2 0 3.2 1.4 3.2 4.1V20z"/></svg></a>
                 </div>
             </div>
         </div>
@@ -512,6 +557,46 @@
 <script>
     document.querySelector('.yu-burger').addEventListener('click', function () {
         document.querySelector('.yu-header').classList.toggle('is-open');
+    });
+    document.querySelectorAll('[data-yu-slider]').forEach(function (root) {
+        var track = root.querySelector('.yu-track');
+        var slides = root.querySelectorAll('.yu-slide');
+        var dots = root.querySelectorAll('.yu-dot');
+        var index = 0;
+        function go(next) {
+            index = (next + slides.length) % slides.length;
+            track.style.transform = 'translateX(' + (-index * 100) + '%)';
+            dots.forEach(function (dot, dotIndex) {
+                dot.classList.toggle('is-on', dotIndex === index);
+            });
+        }
+        var prev = root.querySelector('.yu-prev');
+        var next = root.querySelector('.yu-next');
+        if (prev) prev.addEventListener('click', function () { go(index - 1); });
+        if (next) next.addEventListener('click', function () { go(index + 1); });
+        dots.forEach(function (dot, dotIndex) {
+            dot.addEventListener('click', function () { go(dotIndex); });
+        });
+    });
+    document.querySelectorAll('[data-yu-photos]').forEach(function (root) {
+        var row = root.querySelector('.yu-gal-slide');
+        var dots = root.querySelectorAll('.yu-dot');
+        var index = 0;
+        function go(next) {
+            var imgs = Array.prototype.slice.call(row.querySelectorAll('img'));
+            index = (next + imgs.length) % imgs.length;
+            imgs.forEach(function (img, imgIndex) {
+                row.appendChild(imgs[(index + imgIndex) % imgs.length]);
+            });
+            dots.forEach(function (dot, dotIndex) {
+                dot.classList.toggle('is-on', dotIndex === index);
+            });
+        }
+        root.querySelector('.yu-prev').addEventListener('click', function () { go(index - 1); });
+        root.querySelector('.yu-next').addEventListener('click', function () { go(index + 1); });
+        dots.forEach(function (dot, dotIndex) {
+            dot.addEventListener('click', function () { go(dotIndex); });
+        });
     });
 </script>
 @endsection
