@@ -120,6 +120,7 @@
     .yu-footer h4 { color: #fff; font-size: 32px; margin-bottom: 8px; display: flex; align-items: center; gap: 8px; }
     .yu-footer h4 svg { width: 22px; height: 22px; fill: #fff; flex: none; }
     .yu-contact { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 28px; }
+    .yu-map { width: 100%; height: 420px; object-fit: cover; display: block; margin: 0 0 28px; border: 0; }
     .yu-info { background: #f4f4f4; padding: 30px; display: flex; align-items: center; gap: 18px; }
     .yu-info i, .yu-info i:before { font-family: icomoon; font-style: normal; font-weight: normal; font-size: 24px; line-height: 1; color: #fff; }
     .yu-info i { flex: none; width: 56px; height: 56px; border-radius: 50%; background: rgb(213, 62, 62); display: inline-flex; align-items: center; justify-content: center; }
@@ -532,6 +533,7 @@
                     </div>
                 </div>
             </div>
+            <img class="yu-map" alt="Map of A108 Adam Street, New York" src="{{ template_asset('img/map-newyork.jpg') }}">
             <form class="yu-form" action="#contact" method="get">
                 <input type="text" name="full-name" placeholder="Full Name">
                 <input type="email" name="email" placeholder="Email">
