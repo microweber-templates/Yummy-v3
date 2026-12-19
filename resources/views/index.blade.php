@@ -151,6 +151,8 @@
         .yu-hero h1 { font-size: 32px; }
         .yu-head h2, .yu-head h3 { font-size: 24.71px; font-weight: 600; }
         .yu-call h2, .yu-counts h2, .yu-party h2 { font-size: 32px; }
+        .yu-counts { height: auto; }
+        .yu-counts-row { height: auto; grid-template-columns: 1fr; padding: 0 12px; gap: 14px; }
         .yu-why-box h3, .yu-party h3 { font-size: 32px; }
         .yu-feats, .yu-dishes, .yu-parties, .yu-chefs, .yu-footer-row { grid-template-columns: 1fr; }
         .yu-why-box { min-height: 0; }
