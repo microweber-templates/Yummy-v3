@@ -4,6 +4,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/vendor/microweber-packages/frontend-assets-libs/mw-icons-mind/line/style.css">
 <style>
     body.Yummy .navigation-holder,
     body.Yummy #footer-layout,
@@ -64,12 +65,11 @@
     .yu a.yu-more { display: inline-flex; align-items: center; justify-content: center; margin-top: 12px; width: 132px; height: 50px; padding: 0; background: #dd5a5a; color: #fff; border-radius: 33px; font-size: 16px; }
     .yu-feats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; padding-top: 48px; }
     .yu-feats article { background: #fff; text-align: center; padding: 36px 16px 28px; display: flex; flex-direction: column; align-items: center; }
-    .yu-badge { width: 64px; height: 64px; border-radius: 50%; background: rgba(206, 18, 18, 0.1); color: #d53e3e; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 16px; }
-    .yu-badge svg { width: 32px; height: 32px; fill: currentColor; }
+    .yu-badge { width: 64px; height: 64px; color: rgb(213, 62, 62); display: inline-flex; align-items: center; justify-content: center; margin-bottom: 16px; }
+    .yu-badge i, .yu-badge i:before { font-family: icomoon; font-style: normal; font-weight: normal; font-size: 32px; line-height: 1; color: rgb(213, 62, 62); }
     .yu-feats h5 { font-size: 24px; margin: 0 0 8px; text-align: center; }
     .yu-feats p { margin: 0; font-size: 20px; text-align: center; }
-    .yu-counts { position: relative; background: #222 center/cover no-repeat; color: #fff; height: 350px; }
-    .yu-counts:before { content: ""; position: absolute; inset: 0; background: rgba(0, 0, 0, 0.63); }
+    .yu-counts { position: relative; background: rgb(94, 94, 94); color: #fff; height: 350px; }
     .yu-counts-row { position: relative; max-width: 1140px; height: 350px; margin: 0 auto; padding: 0 20px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); text-align: center; gap: 12px; align-items: center; }
     .yu-counts h2 { color: #fff; font-size: 52px; }
     .yu-counts p { margin: 0; color: #fff; font-size: 20px; font-weight: 700; }
@@ -77,9 +77,9 @@
     .yu-tab { border: 0; background: transparent; font-family: inherit; font-size: 20px; font-weight: 700; letter-spacing: 1.1px; cursor: pointer; color: #000; padding: 8px 18px; }
     .yu-tab.is-on { color: #d53e3e; text-decoration: underline; text-underline-offset: 4px; background: #fff; border: 1px solid #f0d6d6; border-radius: 50px; }
     .yu-dishes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
-    .yu-dish { background: #fbecec; min-width: 0; border-radius: 30px; overflow: hidden; }
-    .yu-dish-photo { height: 300px; background: #fff center/contain no-repeat; position: relative; }
-    .yu-price { position: absolute; right: 0; top: 0; min-width: 92px; height: 42px; padding: 0 14px; border-radius: 0 0 0 12px; background: #d53e3e; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 700; }
+    .yu-dish { background: #fbecec; min-width: 0; border-radius: 30px; overflow: visible; }
+    .yu-dish-photo { height: 300px; background: transparent center/cover no-repeat; position: relative; border-radius: 30px; }
+    .yu-price { position: absolute; right: -10px; top: -30px; width: 130px; height: 130px; padding: 0; border-radius: 50%; background: rgb(213, 62, 62); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 700; }
     .yu-dish-body { padding: 22px 18px 26px; }
     .yu-dish h3 { font-size: 28px; margin-bottom: 8px; }
     .yu-tags { display: flex; flex-wrap: wrap; gap: 10px; }
@@ -108,9 +108,9 @@
     .yu-party h3 { font-size: 44px; }
     .yu-party h2 { font-size: 52px; display: inline-block; border-bottom: 2px solid #d53e3e; line-height: 1; padding-bottom: 4px; }
     .yu-chefs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
-    .yu-chefs article { background: #e6e6e6; padding: 28px 18px; }
+    .yu-chefs article { background: transparent; padding: 0; }
     .yu-chefs h4 { font-size: 32px; margin-top: 0; }
-    .yu-chefs p { margin: 4px 0; }
+    .yu-chefs p { margin: 0; font-size: 20px; font-weight: 600; }
     .yu-book { display: grid; grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr); min-height: 500px; }
     .yu-book-photo { background: #222 center/cover no-repeat; min-height: 320px; }
     .yu-book-form { background: rgba(55, 55, 63, 0.04); padding: 36px 28px; }
@@ -119,7 +119,9 @@
     .yu-footer h4 { color: #fff; font-size: 32px; margin-bottom: 8px; display: flex; align-items: center; gap: 8px; }
     .yu-footer h4 svg { width: 22px; height: 22px; fill: #fff; flex: none; }
     .yu-contact { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 28px; }
-    .yu-info { background: #f4f4f4; padding: 22px 24px; }
+    .yu-info { background: #f4f4f4; padding: 30px; display: flex; align-items: center; gap: 18px; }
+    .yu-info i, .yu-info i:before { font-family: icomoon; font-style: normal; font-weight: normal; font-size: 24px; line-height: 1; color: #fff; }
+    .yu-info i { flex: none; width: 56px; height: 56px; border-radius: 50%; background: rgb(213, 62, 62); display: inline-flex; align-items: center; justify-content: center; }
     .yu-info h4 { font-size: 32px; }
     .yu-info p { margin: 6px 0 0; }
     .yu-footer { background: #1f1f24; color: #fff; padding: 56px 20px 24px; }
@@ -242,17 +244,17 @@
             </div>
             <div class="yu-feats">
                 <article>
-                    <span class="yu-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l5 5v15H6V2zm8 1.5V8h4.5L14 3.5zM8 12h8v1.5H8V12zm0 3h8v1.5H8V15zm0 3h5v1.5H8V18z"/></svg></span>
+                    <span class="yu-badge"><i class="mw-micon-File-Clipboard" aria-hidden="true"></i></span>
                     <h5>Corporis voluptates officia eiusmod</h5>
                     <p>Consequuntur sunt aut quasi enim aliquam quae harum pariatur laboris nisi ut aliquip</p>
                 </article>
                 <article>
-                    <span class="yu-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l4 7 7 .8-5.2 4.7L19.5 22 12 18.2 4.5 22l1.7-7.5L1 7.8 8 7l4-5z"/></svg></span>
+                    <span class="yu-badge"><i class="mw-micon-Diamond" aria-hidden="true"></i></span>
                     <h5>Ullamco laboris ladore pan</h5>
                     <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt</p>
                 </article>
                 <article>
-                    <span class="yu-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v4c0 5-3.8 8.4-9 10-5.2-1.6-9-5-9-10V7zm2 1.2V11c0 3.8 2.8 6.6 7 8 4.2-1.4 7-4.2 7-8V8.2l-7-3.1-7 3.1z"/></svg></span>
+                    <span class="yu-badge"><i class="mw-micon-Box-withFolders" aria-hidden="true"></i></span>
                     <h5>Labore consequatur incidid dolore</h5>
                     <p>Aut suscipit aut cum nemo deleniti aut omnis. Doloribus ut maiores omnis facere</p>
                 </article>
@@ -260,7 +262,7 @@
         </div>
     </section>
 
-    <section class="yu-counts" style="background-image: url('{{ $pic('stats-bg.jpg') }}')">
+    <section class="yu-counts">
         <div class="yu-counts-row">
             <div><h2>232</h2><p>Clients</p></div>
             <div><h2>521</h2><p>Projects</p></div>
@@ -428,17 +430,14 @@
                 <article>
                     <h4>Beverly A Richardson</h4>
                     <p>Master Chef</p>
-                    <p>Pop culture specialist. Evil tv practitioner. Friend of animals everywhere. Creator.</p>
                 </article>
                 <article>
                     <h4>Margaret J Otero</h4>
                     <p>Patissier</p>
-                    <p>Gamer. Incurable twitter buff. Communicator. Zombie nerd. Devoted student.</p>
                 </article>
                 <article>
                     <h4>Maryln E Walker</h4>
                     <p>Cook</p>
-                    <p>Gamer. Music maven. Hardcore social media ninja. Reader. Beer buff.</p>
                 </article>
             </div>
         </div>
@@ -499,20 +498,32 @@
             </div>
             <div class="yu-contact">
                 <div class="yu-info">
-                    <h4>Our Address</h4>
-                    <p>A108 Adam Street, New York, NY 535022</p>
+                    <i class="mw-micon-Map2" aria-hidden="true"></i>
+                    <div>
+                        <h4>Our Address</h4>
+                        <p>A108 Adam Street, New York, NY 535022</p>
+                    </div>
                 </div>
                 <div class="yu-info">
-                    <h4>Email Us</h4>
-                    <p>contact@example.com</p>
+                    <i class="mw-micon-Email" aria-hidden="true"></i>
+                    <div>
+                        <h4>Email Us</h4>
+                        <p>contact@example.com</p>
+                    </div>
                 </div>
                 <div class="yu-info">
-                    <h4>Call Us</h4>
-                    <p>+1 5589 55488 55</p>
+                    <i class="mw-micon-Telephone" aria-hidden="true"></i>
+                    <div>
+                        <h4>Call Us</h4>
+                        <p>+1 5589 55488 55</p>
+                    </div>
                 </div>
                 <div class="yu-info">
-                    <h4>Opening Hours</h4>
-                    <p>Mon-Sat: 11AM - 23PM; Sunday: Closed</p>
+                    <i class="mw-micon-Network" aria-hidden="true"></i>
+                    <div>
+                        <h4>Opening Hours</h4>
+                        <p>Mon-Sat: 11AM - 23PM; Sunday: Closed</p>
+                    </div>
                 </div>
             </div>
             <form class="yu-form" action="#contact" method="get">
