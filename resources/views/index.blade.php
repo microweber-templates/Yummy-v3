@@ -108,7 +108,8 @@
     .yu-party h3 { font-size: 44px; }
     .yu-party h2 { font-size: 52px; display: inline-block; border-bottom: 2px solid #d53e3e; line-height: 1; padding-bottom: 4px; }
     .yu-chefs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
-    .yu-chefs article { background: transparent; padding: 0; }
+    .yu-chefs article { background: transparent; padding: 0; min-width: 0; }
+    .yu-chefs img { width: 100%; max-width: 350px; aspect-ratio: 1; height: auto; object-fit: cover; margin: 0 0 16px; }
     .yu-chefs h4 { font-size: 32px; margin-top: 0; }
     .yu-chefs p { margin: 0; font-size: 20px; font-weight: 600; }
     .yu-book { display: grid; grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr); min-height: 500px; }
@@ -428,14 +429,17 @@
             </div>
             <div class="yu-chefs">
                 <article>
+                    <img src="{{ $pic('tn-chefs-1-3499343984.jpg') }}" alt="" width="350" height="350">
                     <h4>Beverly A Richardson</h4>
                     <p>Master Chef</p>
                 </article>
                 <article>
+                    <img src="{{ $pic('tn-chefs-2-1979979270.jpg') }}" alt="" width="350" height="350">
                     <h4>Margaret J Otero</h4>
                     <p>Patissier</p>
                 </article>
                 <article>
+                    <img src="{{ $pic('tn-chefs-3-1764649936.jpg') }}" alt="" width="350" height="350">
                     <h4>Maryln E Walker</h4>
                     <p>Cook</p>
                 </article>
