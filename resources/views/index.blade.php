@@ -184,6 +184,7 @@
 @endsection
 
 @section('content')
+<div class="edit" rel="content" field="content">
 @php
     $pic = function ($file) {
         return template_asset('img/page/'.$file).'?v=2';
@@ -671,4 +672,5 @@
 })();
 </script>
 
+</div>
 @endsection
