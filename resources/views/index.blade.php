@@ -215,7 +215,7 @@
         <div class="yu-hero-grid">
             <div>
                 <h1>Enjoy Your Healthy<br>Delicious Food</h1>
-                <p>Sed autem laudantium dolores. Voluptatem itaque ea consequatur eveniet. Eum quas beatae cumque eum quaerat.</p>
+                <p>Seasonal ingredients, cooked simply and served with care. Join us for breakfast, lunch or a long, relaxed dinner.</p>
                 <div class="yu-hero-actions">
                     <a class="yu-book yu-book-hero" href="#book"><span>Book</span><span>a</span><span>Table</span></a>
                     <a class="yu-hero-play" href="https://www.youtube.com/watch?v=LXb3EKWsInQ" aria-label="Play"></a>
@@ -239,13 +239,13 @@
                     </div>
                 </div>
                 <div class="yu-about-copy">
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                    <p>Yummy started as a small family kitchen and grew into a neighbourhood restaurant where everyone is welcome.</p>
                     <ul>
-                        <li>Ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
-                        <li>Duis aute irure dolor in reprehenderit in voluptate velit.</li>
-                        <li>Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate trideta storacalaperda mastiro dolore eu fugiat nulla pariatur.</li>
+                        <li>Fresh produce delivered daily from local farms and markets.</li>
+                        <li>Recipes refined over three generations of home cooking.</li>
+                        <li>Bread baked in-house each morning, alongside pastries from our own patisserie.</li>
                     </ul>
-                    <p>Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident</p>
+                    <p>Fresh produce delivered daily from local farms and markets. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident</p>
                     <div class="yu-play-wrap">
                         <img src="{{ $pic('about-2.jpg') }}" alt="Restaurant table">
                         <a class="yu-play" href="https://www.youtube.com/watch?v=LXb3EKWsInQ" aria-label="Play"></a>
@@ -259,26 +259,26 @@
         <div class="yu-wrap yu-why-grid">
             <div class="yu-why-box">
                 <h3>Why Choose Yummy?</h3>
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Duis aute irure dolor in reprehenderit</p>
-                <p>Asperiores dolores sed et. Tenetur quia eos. Autem tempore quibusdam vel necessitatibus optio ad corporis.</p>
-                <p>Tenetur quia eos. Autem tempore quibusdam vel necessitatibus optio ad corporis. Tenetur quia eos. Autem tempore quibusdam vel necessitatibus optio ad corporis.</p>
+                <p>Honest food made from scratch every day, a kitchen you can see into, and a team that loves to look after its guests.</p>
+                <p>Fresh ingredients, fair prices and a warm welcome every time you visit.</p>
+                <p>Whether it is a quick lunch or a celebration dinner, we cook every plate to order and serve it with a smile.</p>
                 <a class="yu-more" href="#about">Learn More</a>
             </div>
             <div class="yu-feats">
                 <article>
                     <span class="yu-badge"><i class="mw-micon-File-Clipboard" aria-hidden="true"></i></span>
-                    <h5>Corporis voluptates officia eiusmod</h5>
-                    <p>Consequuntur sunt aut quasi enim aliquam quae harum pariatur laboris nisi ut aliquip</p>
+                    <h5>Locally sourced ingredients</h5>
+                    <p>We work with nearby farms and markets, so everything on your plate is fresh and in season.</p>
                 </article>
                 <article>
                     <span class="yu-badge"><i class="mw-micon-Diamond" aria-hidden="true"></i></span>
-                    <h5>Ullamco laboris ladore pan</h5>
-                    <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt</p>
+                    <h5>Cooked fresh to order</h5>
+                    <p>Nothing waits under a heat lamp. Every dish is prepared the moment you order it.</p>
                 </article>
                 <article>
                     <span class="yu-badge"><i class="mw-micon-Box-withFolders" aria-hidden="true"></i></span>
-                    <h5>Labore consequatur incidid dolore</h5>
-                    <p>Aut suscipit aut cum nemo deleniti aut omnis. Doloribus ut maiores omnis facere</p>
+                    <h5>A table for every occasion</h5>
+                    <p>Cosy corners for two, long tables for friends and a private room for your celebrations.</p>
                 </article>
             </div>
         </div>
@@ -288,7 +288,7 @@
         <div class="yu-counts-row">
             <div><h2>232</h2><p>Clients</p></div>
             <div><h2>521</h2><p>Projects</p></div>
-            <div><h2>1453</h2><p>Hour Of Support</p></div>
+            <div><h2>1453</h2><p>Dishes Served Daily</p></div>
             <div><h2>32</h2><p>Workers</p></div>
         </div>
     </section>
@@ -296,7 +296,7 @@
     <section class="yu-section" id="menu">
         <div class="yu-wrap" id="dishes">
             <div class="yu-head">
-                <p>LATEST COURSES</p>
+                <p>OUR MENU</p>
                 <h2>Check Our <span class="yu-red">Yummy Menu</span></h2>
             </div>
             <div class="yu-tabs">
@@ -310,43 +310,43 @@
                 <article class="yu-dish">
                     <div class="yu-dish-photo" style="background-image: url('{{ $pic('tn-menu-item-1-23033317.png') }}')"><div class="yu-price">$ 5.95</div></div>
                     <div class="yu-dish-body">
-                        <h3>Magnam Tiste</h3>
-                        <div class="yu-tags"><span>Lorem</span><span>Deren</span><span>Trataro</span><span>Fliede</span><span>Nerada</span></div>
+                        <h3>Lemon Cheesecake</h3>
+                        <div class="yu-tags"><span>Fresh</span><span>Seasonal</span><span>House-made</span><span>Local</span><span>Signature</span></div>
                     </div>
                 </article>
                 <article class="yu-dish">
                     <div class="yu-dish-photo" style="background-image: url('{{ $pic('tn-menu-item-2-1472959581.png') }}')"><div class="yu-price">$ 14.95</div></div>
                     <div class="yu-dish-body">
-                        <h3>Aut Luia</h3>
-                        <div class="yu-tags"><span>Lorem</span><span>Trataro</span><span>Fliede</span></div>
+                        <h3>Slow-Cooked Beef Ribs</h3>
+                        <div class="yu-tags"><span>Fresh</span><span>House-made</span><span>Local</span></div>
                     </div>
                 </article>
                 <article class="yu-dish">
                     <div class="yu-dish-photo" style="background-image: url('{{ $pic('tn-menu-item-3-2547721202.png') }}')"><div class="yu-price">$ 8.95</div></div>
                     <div class="yu-dish-body">
-                        <h3>Est Eligendi</h3>
-                        <div class="yu-tags"><span>Lorem</span><span>Deren</span><span>Trataro</span></div>
+                        <h3>Buttermilk Pancakes</h3>
+                        <div class="yu-tags"><span>Fresh</span><span>Seasonal</span><span>House-made</span></div>
                     </div>
                 </article>
                 <article class="yu-dish">
                     <div class="yu-dish-photo" style="background-image: url('{{ $pic('tn-menu-item-4-3720078353.png') }}')"><div class="yu-price">$ 12.95</div></div>
                     <div class="yu-dish-body">
-                        <h3>Eos Luibusdam</h3>
-                        <div class="yu-tags"><span>Lorem</span><span>Deren</span><span>Trataro</span><span>Fliede</span></div>
+                        <h3>Creamy Mushroom Soup</h3>
+                        <div class="yu-tags"><span>Fresh</span><span>Seasonal</span><span>House-made</span><span>Local</span></div>
                     </div>
                 </article>
                 <article class="yu-dish">
                     <div class="yu-dish-photo" style="background-image: url('{{ $pic('tn-menu-item-5-3740036447.png') }}')"><div class="yu-price">$ 12.95</div></div>
                     <div class="yu-dish-body">
-                        <h3>Eos Luibusdam</h3>
-                        <div class="yu-tags"><span>Lorem</span><span>Deren</span><span>Trataro</span><span>Fliede</span></div>
+                        <h3>Grilled Chicken Salad</h3>
+                        <div class="yu-tags"><span>Fresh</span><span>Seasonal</span><span>House-made</span><span>Local</span></div>
                     </div>
                 </article>
                 <article class="yu-dish">
                     <div class="yu-dish-photo" style="background-image: url('{{ $pic('tn-menu-item-6-3928976072.png') }}')"><p class="yu-cat">Breakfast</p><div class="yu-price">$ 9.95</div></div>
                     <div class="yu-dish-body">
-                        <h3>Laboriosam Direva</h3>
-                        <div class="yu-tags"><span>Trataro</span><span>Nerada</span><span>Fliede</span></div>
+                        <h3>Garden Bruschetta</h3>
+                        <div class="yu-tags"><span>House-made</span><span>Signature</span><span>Local</span></div>
                     </div>
                 </article>
             </div>
@@ -363,39 +363,39 @@
                 <div class="yu-viewport">
                     <div class="yu-track">
                         <article class="yu-slide yu-quote">
-                            <h4>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</h4>
+                            <h4>The tasting menu was a delight from the first bite to dessert. Warm service, beautiful plates and a wine pairing that was spot on.</h4>
                             <div>
-                                <h5>Wilma Hover</h5>
-                                <p>Example Inc.</p>
-                                <p>www.example.com</p>
-                                <p>Creator</p>
+                                <h5>Emma Collins</h5>
+                                <p>Anniversary dinner</p>
+                                
+                                <p>Dinner guest</p>
                             </div>
                         </article>
                         <article class="yu-slide yu-quote">
-                            <h4>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</h4>
+                            <h4>Our weekly lunch spot. Fresh ingredients, generous portions and staff who remember exactly how we like our coffee.</h4>
                             <div>
-                                <h5>Hattie Nelson</h5>
-                                <p>Example Inc.</p>
-                                <p>www.example.com</p>
-                                <p>Game Designer</p>
+                                <h5>Olivia Hart</h5>
+                                <p>Weekly guest</p>
+                                
+                                <p>Lunch regular</p>
                             </div>
                         </article>
                         <article class="yu-slide yu-quote">
-                            <h4>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</h4>
+                            <h4>We booked a table for ten and everything arrived hot and together. The kitchen clearly cares about every single dish.</h4>
                             <div>
-                                <h5>John Doe</h5>
-                                <p>Example Inc.</p>
-                                <p>www.example.com</p>
-                                <p>Social Media Ninja</p>
+                                <h5>Jonas Weber</h5>
+                                <p>Birthday celebration</p>
+                                
+                                <p>Party of ten</p>
                             </div>
                         </article>
                         <article class="yu-slide yu-quote">
-                            <h4>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</h4>
+                            <h4>Best slow-cooked ribs in town and a dessert menu worth saving room for. We left planning our next visit.</h4>
                             <div>
-                                <h5>Mark Brown</h5>
-                                <p>Example Inc.</p>
-                                <p>www.example.com</p>
-                                <p>Social Media Ninja</p>
+                                <h5>Mateo Silva</h5>
+                                <p>First-time visit</p>
+                                
+                                <p>Dinner guest</p>
                             </div>
                         </article>
                     </div>
